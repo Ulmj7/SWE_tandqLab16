@@ -42,6 +42,12 @@ class TicketPricingTest {
         assertThrows(IllegalArgumentException.class, () -> tp.basePrice(-1));
     }
 
+    @Test
+    @DisplayName("basePrice: 0 нас хүчинтэй бөгөөд үнэгүй")
+    void newbornTicketIsFree() {
+        assertEquals(0, tp.basePrice(0));
+    }
+
     @ParameterizedTest(name = "basePrice({0}) = {1}")
     @CsvSource({"5, 0", "6, 5000", "17, 5000", "18, 10000", "64, 10000", "65, 4000", "120, 4000"})
     void basePriceAtAgeBoundaries(int age, int expectedPrice) {
@@ -79,7 +85,7 @@ class TicketPricingTest {
     }
 
     @ParameterizedTest(name = "finalPrice(30, false, {0}) = {1}")
-    @CsvSource({"1, 10000", "11, 8500"})
+    @CsvSource({"1, 10000", "9, 10000", "11, 8500"})
     void adultPriceOnWeekday(int groupSize, int expectedPrice) {
         assertEquals(expectedPrice, tp.finalPrice(30, false, groupSize));
     }
@@ -88,5 +94,14 @@ class TicketPricingTest {
     @DisplayName("finalPrice: 10 хүний бүлэг, энгийн өдөр 8500")
     void groupDiscountWeekday() {
         assertEquals(8500, tp.finalPrice(30, false, 10));
+    }
+
+    @ParameterizedTest(name = "finalPrice({0}, true, {1}) = {2}")
+    @CsvSource({
+        "30, 9, 12000", "30, 10, 10200", "30, 11, 10200",
+        "5, 10, 0", "6, 10, 5100", "65, 10, 4080"
+    })
+    void weekendPriceWithGroupDiscountBoundary(int age, int groupSize, int expectedPrice) {
+        assertEquals(expectedPrice, tp.finalPrice(age, true, groupSize));
     }
 }
