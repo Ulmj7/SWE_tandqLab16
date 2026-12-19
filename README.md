@@ -1,4 +1,4 @@
-# Лаб 15 — Git workflow, PR review, CI
+# Лаб 16 — Git workflow, PR review, CI
 
     Оюутан — Г. Үлэмж
     Оюутны код — B232270805
@@ -47,6 +47,8 @@ Feature branch → PR → ногоон CI → checklist review → merge.
 ## Review
 
 PR бүрийг [review-checklist.md](review-checklist.md)-ийн дагуу шалгана.
+Г. Үлэмжийн хоёр PR-д өгсөн review болон мөрийн саналуудыг
+[оюутны review](results/lab16.md#оюутны-review)-д хадгалсан.
 AI-ийн дотоод шалгалт, оюутны хийсэн ажил болон хэмжилтийн эх үүсвэрийг
 [лабораторийн үр дүнд](results/lab16.md) тэмдэглэсэн.
 
