@@ -1,0 +1,16 @@
+$ date -Iseconds
+2026-12-20T20:04:27+08:00
+$ git log --oneline -1
+ca9dafb revert: restore the starter ticket pricing code and tests
+$ git push origin HEAD:main
+remote: error: GH013: Repository rule violations found for refs/heads/main.
+remote: Review all repository rules at https://github.com/Ulmj7/SWE_tandqLab16/rules?ref=refs%2Fheads%2Fmain
+remote:
+remote: - Changes must be made through a pull request.
+remote:
+remote: - Required status check "build" is expected.
+remote:
+To https://github.com/Ulmj7/SWE_tandqLab16.git
+ ! [remote rejected] HEAD -> main (push declined due to repository rule violations)
+error: failed to push some refs to 'https://github.com/Ulmj7/SWE_tandqLab16.git'
+[exit code: 1]
