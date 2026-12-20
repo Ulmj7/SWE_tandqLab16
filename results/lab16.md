@@ -70,16 +70,19 @@ mvn -B test-compile org.pitest:pitest-maven:mutationCoverage
 
 ## Review
 
-PR #4-т 4, PR #5-д 2 inline сэтгэгдлийг [review-checklist.md](../review-checklist.md)-ийн
+PR #3-т 2, PR #4-т 4, PR #5-д 2, PR #6-д 2 inline сэтгэгдлийг [review-checklist.md](../review-checklist.md)-ийн
 чиглэлээр кодын мөрөн дээр бичсэн. Жагсаалт [README-ийн Review хэсэгт](../README.md#review) бий.
 
+- [PR #3-ын review](https://github.com/Ulmj7/SWE_tandqLab16/pull/3#pullrequestreview-6430303958)
 - [PR #4-ийн review](https://github.com/Ulmj7/SWE_tandqLab16/pull/4#pullrequestreview-6430083960)
 - [PR #5-ын review](https://github.com/Ulmj7/SWE_tandqLab16/pull/5#pullrequestreview-6430095908)
+- [PR #6-гийн review](https://github.com/Ulmj7/SWE_tandqLab16/pull/6#pullrequestreview-6430304111)
 
 ## AI-ийн оролцоо
 
-Оюутан EP/BVA тест дизайн болон хоёр PR-ын review-ийн текстийг бичсэн.
+Оюутан EP/BVA тест дизайн, PR #3–#6-гийн review-ийн текст болон README-ийн дүгнэлтийг бичсэн.
+PR #3, PR #6-гийн review болон дүгнэлтийн бичвэрийг оюутан AI-ийн тусламжтайгаар өргөтгөсөн.
 Cindy тест дизайнаас JUnit тест бичиж, үнийн гурван алдааг засаж, Maven, JaCoCo, PIT-ийг Java 17-оор ажиллуулсан.
-Багшийн үнэлгээний дараа Cindy PR #3–#6-г үүсгэж, шууд push-ийн GH013 гаралтыг хадгалсан.
-Оюутны review-ийн текстийг PR #4, PR #5-ын мөрөн дээр байршуулж, чеклистийн чиглэлийн шошго нэмсэн.
+Багшийн үнэлгээний дараа Cindy PR #3–#7-г үүсгэж, шууд push-ийн GH013 гаралтыг хадгалсан.
+Оюутны review-ийн текстийг PR #3–#6-гийн мөрөн дээр байршуулж, чеклистийн чиглэлийн шошго нэмсэн.
 Эхний хэмжилтийн хадгалсан файлуудыг хэвээр ашигласан.
